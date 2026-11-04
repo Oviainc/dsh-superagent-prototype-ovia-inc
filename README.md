@@ -1,3 +1,7 @@
+> **Ovia Inc fork** — We maintain this fork of [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype), a prototype working towards a more autonomous agent system. **Story:** the collection follows one question — how much of a task can an agent carry alone, and where must supervision stay? A superagent prototype from a frontier lab belongs on that shelf: we evaluate its autonomy patterns against the agent systems we build and the guardrails our own writing argues for. Upstream credit: DeepSeek. License: MIT (see LICENSE). The upstream project is documented below.
+
+---
+
 # dsh-superagent
 
 > **Research prototype for reference only, not an official DeepSeek product.** This code grew out of our team's day-to-day development work, with much of the engineering done by coding agents. Treat it as research code, not production-ready software. It may still contain bugs, and its coding style and engineering practices may be inconsistent. Review and adapt it before using it in your own environment.

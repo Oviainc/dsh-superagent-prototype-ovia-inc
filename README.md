@@ -1,6 +1,24 @@
-> **Ovia Inc fork** — We maintain this fork of [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype), a prototype working towards a more autonomous agent system. **Story:** the collection follows one question — how much of a task can an agent carry alone, and where must supervision stay? A superagent prototype from a frontier lab belongs on that shelf: we evaluate its autonomy patterns against the agent systems we build and the guardrails our own writing argues for. Upstream credit: DeepSeek. License: MIT (see LICENSE). The upstream project is documented below.
+> **Ovia Inc fork reference:** This repository is a fork of [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype), kept by Ovia Inc Studio Lab. Upstream credit: dsh-superagent is a DeepSeek AI research prototype, released under the MIT License, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
 
----
+# dsh-superagent, on the OVIA shelf
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+dsh-superagent sits on the OVIA autonomy shelf: a research prototype of a proactive coding agent that watches one GitHub repository, takes work when someone allowed asks or when a rule the team wrote permits it, does the work in its own session, and answers in the original conversation, with a web panel showing what needs a person. It is packaged as a bundle for DeepSeek Harness, so it also serves the collection as a worked example of a harness plugin carrying a full agent product. The seat is its discipline: the prototype's own philosophy document argues that an agent should take as little human attention as possible and give as much value as possible, acting only when asked or when a written rule allows. That is a supervision pattern OVIA's agent work is measured against. The repo holds no image assets, so this header carries no picture rather than an invented one.
+
+## Story
+
+The fork enters the collection from the question the autonomy shelf exists to answer: how much of a task can an agent carry alone, and where must supervision stay? Upstream states plainly that this is research code, adapted for publication from an internal system, uneven in places and not production software, and that honesty is part of its value here. We evaluate its work-item flow from request to pull request, its allowlist and rule gates, and its attention budget as a design, against the agent systems on the neighbouring shelves. The fork stands at the fork point, level with upstream, and is held as reference.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. dsh-superagent figure sur l'étagère de l'autonomie d'OVIA : un prototype de recherche de DeepSeek, un agent de code proactif qui surveille un dépôt GitHub, agit seulement sur demande autorisée ou selon une règle écrite par l'équipe, et répond dans la conversation d'origine.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. dsh-superagent está en el estante de autonomía de OVIA: un prototipo de investigación de DeepSeek, un agente de código proactivo que vigila un repositorio de GitHub, actúa solo cuando alguien autorizado lo pide o cuando una regla escrita por el equipo lo permite, y responde en la conversación original.
 
 # dsh-superagent
 

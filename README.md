@@ -4,7 +4,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 dsh-superagent sits on the OVIA autonomy shelf: a research prototype of a proactive coding agent that watches one GitHub repository, takes work when someone allowed asks or when a rule the team wrote permits it, does the work in its own session, and answers in the original conversation, with a web panel showing what needs a person. It is packaged as a bundle for DeepSeek Harness, so it also serves the collection as a worked example of a harness plugin carrying a full agent product. The seat is its discipline: the prototype's own philosophy document argues that an agent should take as little human attention as possible and give as much value as possible, acting only when asked or when a written rule allows. That is a supervision pattern OVIA's agent work is measured against. The repo holds no image assets, so this header carries no picture rather than an invented one.
 
